@@ -1,0 +1,384 @@
+The robot records the wheel speed during calibration.
+The robot records the wheel speed before each trial.
+The robot records the wheel speed at the next waypoint.
+The robot records the wheel speed after the wheels stop.
+The robot reads the encoder during calibration.
+The robot reads the encoder before each trial.
+The robot reads the encoder at the next waypoint.
+The robot reads the encoder after the wheels stop.
+The robot estimates its position during calibration.
+The robot estimates its position before each trial.
+The robot estimates its position at the next waypoint.
+The robot estimates its position after the wheels stop.
+The robot checks the sensor offset during calibration.
+The robot checks the sensor offset before each trial.
+The robot checks the sensor offset at the next waypoint.
+The robot checks the sensor offset after the wheels stop.
+The robot follows the marked path during calibration.
+The robot follows the marked path before each trial.
+The robot follows the marked path at the next waypoint.
+The robot follows the marked path after the wheels stop.
+The robot stores a reference reading during calibration.
+The robot stores a reference reading before each trial.
+The robot stores a reference reading at the next waypoint.
+The robot stores a reference reading after the wheels stop.
+The robot measures the turning angle during calibration.
+The robot measures the turning angle before each trial.
+The robot measures the turning angle at the next waypoint.
+The robot measures the turning angle after the wheels stop.
+The robot samples the distance during calibration.
+The robot samples the distance before each trial.
+The robot samples the distance at the next waypoint.
+The robot samples the distance after the wheels stop.
+The robot compares both measurements during calibration.
+The robot compares both measurements before each trial.
+The robot compares both measurements at the next waypoint.
+The robot compares both measurements after the wheels stop.
+The robot updates the local map during calibration.
+The robot updates the local map before each trial.
+The robot updates the local map at the next waypoint.
+The robot updates the local map after the wheels stop.
+The robot logs the calibration error during calibration.
+The robot logs the calibration error before each trial.
+The robot logs the calibration error at the next waypoint.
+The robot logs the calibration error after the wheels stop.
+The robot tracks the target during calibration.
+The robot tracks the target before each trial.
+The robot tracks the target at the next waypoint.
+The robot tracks the target after the wheels stop.
+The robot reduces the motor speed during calibration.
+The robot reduces the motor speed before each trial.
+The robot reduces the motor speed at the next waypoint.
+The robot reduces the motor speed after the wheels stop.
+The robot waits for a stable reading during calibration.
+The robot waits for a stable reading before each trial.
+The robot waits for a stable reading at the next waypoint.
+The robot waits for a stable reading after the wheels stop.
+The robot counts the wheel rotations during calibration.
+The robot counts the wheel rotations before each trial.
+The robot counts the wheel rotations at the next waypoint.
+The robot counts the wheel rotations after the wheels stop.
+The robot checks the battery voltage during calibration.
+The robot checks the battery voltage before each trial.
+The robot checks the battery voltage at the next waypoint.
+The robot checks the battery voltage after the wheels stop.
+The rover records the wheel speed during calibration.
+The rover records the wheel speed before each trial.
+The rover records the wheel speed at the next waypoint.
+The rover records the wheel speed after the wheels stop.
+The rover reads the encoder during calibration.
+The rover reads the encoder before each trial.
+The rover reads the encoder at the next waypoint.
+The rover reads the encoder after the wheels stop.
+The rover estimates its position during calibration.
+The rover estimates its position before each trial.
+The rover estimates its position at the next waypoint.
+The rover estimates its position after the wheels stop.
+The rover checks the sensor offset during calibration.
+The rover checks the sensor offset before each trial.
+The rover checks the sensor offset at the next waypoint.
+The rover checks the sensor offset after the wheels stop.
+The rover follows the marked path during calibration.
+The rover follows the marked path before each trial.
+The rover follows the marked path at the next waypoint.
+The rover follows the marked path after the wheels stop.
+The rover stores a reference reading during calibration.
+The rover stores a reference reading before each trial.
+The rover stores a reference reading at the next waypoint.
+The rover stores a reference reading after the wheels stop.
+The rover measures the turning angle during calibration.
+The rover measures the turning angle before each trial.
+The rover measures the turning angle at the next waypoint.
+The rover measures the turning angle after the wheels stop.
+The rover samples the distance during calibration.
+The rover samples the distance before each trial.
+The rover samples the distance at the next waypoint.
+The rover samples the distance after the wheels stop.
+The rover compares both measurements during calibration.
+The rover compares both measurements before each trial.
+The rover compares both measurements at the next waypoint.
+The rover compares both measurements after the wheels stop.
+The rover updates the local map during calibration.
+The rover updates the local map before each trial.
+The rover updates the local map at the next waypoint.
+The rover updates the local map after the wheels stop.
+The rover logs the calibration error during calibration.
+The rover logs the calibration error before each trial.
+The rover logs the calibration error at the next waypoint.
+The rover logs the calibration error after the wheels stop.
+The rover tracks the target during calibration.
+The rover tracks the target before each trial.
+The rover tracks the target at the next waypoint.
+The rover tracks the target after the wheels stop.
+The rover reduces the motor speed during calibration.
+The rover reduces the motor speed before each trial.
+The rover reduces the motor speed at the next waypoint.
+The rover reduces the motor speed after the wheels stop.
+The rover waits for a stable reading during calibration.
+The rover waits for a stable reading before each trial.
+The rover waits for a stable reading at the next waypoint.
+The rover waits for a stable reading after the wheels stop.
+The rover counts the wheel rotations during calibration.
+The rover counts the wheel rotations before each trial.
+The rover counts the wheel rotations at the next waypoint.
+The rover counts the wheel rotations after the wheels stop.
+The rover checks the battery voltage during calibration.
+The rover checks the battery voltage before each trial.
+The rover checks the battery voltage at the next waypoint.
+The rover checks the battery voltage after the wheels stop.
+The controller records the wheel speed during calibration.
+The controller records the wheel speed before each trial.
+The controller records the wheel speed at the next waypoint.
+The controller records the wheel speed after the wheels stop.
+The controller reads the encoder during calibration.
+The controller reads the encoder before each trial.
+The controller reads the encoder at the next waypoint.
+The controller reads the encoder after the wheels stop.
+The controller estimates its position during calibration.
+The controller estimates its position before each trial.
+The controller estimates its position at the next waypoint.
+The controller estimates its position after the wheels stop.
+The controller checks the sensor offset during calibration.
+The controller checks the sensor offset before each trial.
+The controller checks the sensor offset at the next waypoint.
+The controller checks the sensor offset after the wheels stop.
+The controller follows the marked path during calibration.
+The controller follows the marked path before each trial.
+The controller follows the marked path at the next waypoint.
+The controller follows the marked path after the wheels stop.
+The controller stores a reference reading during calibration.
+The controller stores a reference reading before each trial.
+The controller stores a reference reading at the next waypoint.
+The controller stores a reference reading after the wheels stop.
+The controller measures the turning angle during calibration.
+The controller measures the turning angle before each trial.
+The controller measures the turning angle at the next waypoint.
+The controller measures the turning angle after the wheels stop.
+The controller samples the distance during calibration.
+The controller samples the distance before each trial.
+The controller samples the distance at the next waypoint.
+The controller samples the distance after the wheels stop.
+The controller compares both measurements during calibration.
+The controller compares both measurements before each trial.
+The controller compares both measurements at the next waypoint.
+The controller compares both measurements after the wheels stop.
+The controller updates the local map during calibration.
+The controller updates the local map before each trial.
+The controller updates the local map at the next waypoint.
+The controller updates the local map after the wheels stop.
+The controller logs the calibration error during calibration.
+The controller logs the calibration error before each trial.
+The controller logs the calibration error at the next waypoint.
+The controller logs the calibration error after the wheels stop.
+The controller tracks the target during calibration.
+The controller tracks the target before each trial.
+The controller tracks the target at the next waypoint.
+The controller tracks the target after the wheels stop.
+The controller reduces the motor speed during calibration.
+The controller reduces the motor speed before each trial.
+The controller reduces the motor speed at the next waypoint.
+The controller reduces the motor speed after the wheels stop.
+The controller waits for a stable reading during calibration.
+The controller waits for a stable reading before each trial.
+The controller waits for a stable reading at the next waypoint.
+The controller waits for a stable reading after the wheels stop.
+The controller counts the wheel rotations during calibration.
+The controller counts the wheel rotations before each trial.
+The controller counts the wheel rotations at the next waypoint.
+The controller counts the wheel rotations after the wheels stop.
+The controller checks the battery voltage during calibration.
+The controller checks the battery voltage before each trial.
+The controller checks the battery voltage at the next waypoint.
+The controller checks the battery voltage after the wheels stop.
+The simulator records the wheel speed during calibration.
+The simulator records the wheel speed before each trial.
+The simulator records the wheel speed at the next waypoint.
+The simulator records the wheel speed after the wheels stop.
+The simulator reads the encoder during calibration.
+The simulator reads the encoder before each trial.
+The simulator reads the encoder at the next waypoint.
+The simulator reads the encoder after the wheels stop.
+The simulator estimates its position during calibration.
+The simulator estimates its position before each trial.
+The simulator estimates its position at the next waypoint.
+The simulator estimates its position after the wheels stop.
+The simulator checks the sensor offset during calibration.
+The simulator checks the sensor offset before each trial.
+The simulator checks the sensor offset at the next waypoint.
+The simulator checks the sensor offset after the wheels stop.
+The simulator follows the marked path during calibration.
+The simulator follows the marked path before each trial.
+The simulator follows the marked path at the next waypoint.
+The simulator follows the marked path after the wheels stop.
+The simulator stores a reference reading during calibration.
+The simulator stores a reference reading before each trial.
+The simulator stores a reference reading at the next waypoint.
+The simulator stores a reference reading after the wheels stop.
+The simulator measures the turning angle during calibration.
+The simulator measures the turning angle before each trial.
+The simulator measures the turning angle at the next waypoint.
+The simulator measures the turning angle after the wheels stop.
+The simulator samples the distance during calibration.
+The simulator samples the distance before each trial.
+The simulator samples the distance at the next waypoint.
+The simulator samples the distance after the wheels stop.
+The simulator compares both measurements during calibration.
+The simulator compares both measurements before each trial.
+The simulator compares both measurements at the next waypoint.
+The simulator compares both measurements after the wheels stop.
+The simulator updates the local map during calibration.
+The simulator updates the local map before each trial.
+The simulator updates the local map at the next waypoint.
+The simulator updates the local map after the wheels stop.
+The simulator logs the calibration error during calibration.
+The simulator logs the calibration error before each trial.
+The simulator logs the calibration error at the next waypoint.
+The simulator logs the calibration error after the wheels stop.
+The simulator tracks the target during calibration.
+The simulator tracks the target before each trial.
+The simulator tracks the target at the next waypoint.
+The simulator tracks the target after the wheels stop.
+The simulator reduces the motor speed during calibration.
+The simulator reduces the motor speed before each trial.
+The simulator reduces the motor speed at the next waypoint.
+The simulator reduces the motor speed after the wheels stop.
+The simulator waits for a stable reading during calibration.
+The simulator waits for a stable reading before each trial.
+The simulator waits for a stable reading at the next waypoint.
+The simulator waits for a stable reading after the wheels stop.
+The simulator counts the wheel rotations during calibration.
+The simulator counts the wheel rotations before each trial.
+The simulator counts the wheel rotations at the next waypoint.
+The simulator counts the wheel rotations after the wheels stop.
+The simulator checks the battery voltage during calibration.
+The simulator checks the battery voltage before each trial.
+The simulator checks the battery voltage at the next waypoint.
+The simulator checks the battery voltage after the wheels stop.
+The test rig records the wheel speed during calibration.
+The test rig records the wheel speed before each trial.
+The test rig records the wheel speed at the next waypoint.
+The test rig records the wheel speed after the wheels stop.
+The test rig reads the encoder during calibration.
+The test rig reads the encoder before each trial.
+The test rig reads the encoder at the next waypoint.
+The test rig reads the encoder after the wheels stop.
+The test rig estimates its position during calibration.
+The test rig estimates its position before each trial.
+The test rig estimates its position at the next waypoint.
+The test rig estimates its position after the wheels stop.
+The test rig checks the sensor offset during calibration.
+The test rig checks the sensor offset before each trial.
+The test rig checks the sensor offset at the next waypoint.
+The test rig checks the sensor offset after the wheels stop.
+The test rig follows the marked path during calibration.
+The test rig follows the marked path before each trial.
+The test rig follows the marked path at the next waypoint.
+The test rig follows the marked path after the wheels stop.
+The test rig stores a reference reading during calibration.
+The test rig stores a reference reading before each trial.
+The test rig stores a reference reading at the next waypoint.
+The test rig stores a reference reading after the wheels stop.
+The test rig measures the turning angle during calibration.
+The test rig measures the turning angle before each trial.
+The test rig measures the turning angle at the next waypoint.
+The test rig measures the turning angle after the wheels stop.
+The test rig samples the distance during calibration.
+The test rig samples the distance before each trial.
+The test rig samples the distance at the next waypoint.
+The test rig samples the distance after the wheels stop.
+The test rig compares both measurements during calibration.
+The test rig compares both measurements before each trial.
+The test rig compares both measurements at the next waypoint.
+The test rig compares both measurements after the wheels stop.
+The test rig updates the local map during calibration.
+The test rig updates the local map before each trial.
+The test rig updates the local map at the next waypoint.
+The test rig updates the local map after the wheels stop.
+The test rig logs the calibration error during calibration.
+The test rig logs the calibration error before each trial.
+The test rig logs the calibration error at the next waypoint.
+The test rig logs the calibration error after the wheels stop.
+The test rig tracks the target during calibration.
+The test rig tracks the target before each trial.
+The test rig tracks the target at the next waypoint.
+The test rig tracks the target after the wheels stop.
+The test rig reduces the motor speed during calibration.
+The test rig reduces the motor speed before each trial.
+The test rig reduces the motor speed at the next waypoint.
+The test rig reduces the motor speed after the wheels stop.
+The test rig waits for a stable reading during calibration.
+The test rig waits for a stable reading before each trial.
+The test rig waits for a stable reading at the next waypoint.
+The test rig waits for a stable reading after the wheels stop.
+The test rig counts the wheel rotations during calibration.
+The test rig counts the wheel rotations before each trial.
+The test rig counts the wheel rotations at the next waypoint.
+The test rig counts the wheel rotations after the wheels stop.
+The test rig checks the battery voltage during calibration.
+The test rig checks the battery voltage before each trial.
+The test rig checks the battery voltage at the next waypoint.
+The test rig checks the battery voltage after the wheels stop.
+The mobile platform records the wheel speed during calibration.
+The mobile platform records the wheel speed before each trial.
+The mobile platform records the wheel speed at the next waypoint.
+The mobile platform records the wheel speed after the wheels stop.
+The mobile platform reads the encoder during calibration.
+The mobile platform reads the encoder before each trial.
+The mobile platform reads the encoder at the next waypoint.
+The mobile platform reads the encoder after the wheels stop.
+The mobile platform estimates its position during calibration.
+The mobile platform estimates its position before each trial.
+The mobile platform estimates its position at the next waypoint.
+The mobile platform estimates its position after the wheels stop.
+The mobile platform checks the sensor offset during calibration.
+The mobile platform checks the sensor offset before each trial.
+The mobile platform checks the sensor offset at the next waypoint.
+The mobile platform checks the sensor offset after the wheels stop.
+The mobile platform follows the marked path during calibration.
+The mobile platform follows the marked path before each trial.
+The mobile platform follows the marked path at the next waypoint.
+The mobile platform follows the marked path after the wheels stop.
+The mobile platform stores a reference reading during calibration.
+The mobile platform stores a reference reading before each trial.
+The mobile platform stores a reference reading at the next waypoint.
+The mobile platform stores a reference reading after the wheels stop.
+The mobile platform measures the turning angle during calibration.
+The mobile platform measures the turning angle before each trial.
+The mobile platform measures the turning angle at the next waypoint.
+The mobile platform measures the turning angle after the wheels stop.
+The mobile platform samples the distance during calibration.
+The mobile platform samples the distance before each trial.
+The mobile platform samples the distance at the next waypoint.
+The mobile platform samples the distance after the wheels stop.
+The mobile platform compares both measurements during calibration.
+The mobile platform compares both measurements before each trial.
+The mobile platform compares both measurements at the next waypoint.
+The mobile platform compares both measurements after the wheels stop.
+The mobile platform updates the local map during calibration.
+The mobile platform updates the local map before each trial.
+The mobile platform updates the local map at the next waypoint.
+The mobile platform updates the local map after the wheels stop.
+The mobile platform logs the calibration error during calibration.
+The mobile platform logs the calibration error before each trial.
+The mobile platform logs the calibration error at the next waypoint.
+The mobile platform logs the calibration error after the wheels stop.
+The mobile platform tracks the target during calibration.
+The mobile platform tracks the target before each trial.
+The mobile platform tracks the target at the next waypoint.
+The mobile platform tracks the target after the wheels stop.
+The mobile platform reduces the motor speed during calibration.
+The mobile platform reduces the motor speed before each trial.
+The mobile platform reduces the motor speed at the next waypoint.
+The mobile platform reduces the motor speed after the wheels stop.
+The mobile platform waits for a stable reading during calibration.
+The mobile platform waits for a stable reading before each trial.
+The mobile platform waits for a stable reading at the next waypoint.
+The mobile platform waits for a stable reading after the wheels stop.
+The mobile platform counts the wheel rotations during calibration.
+The mobile platform counts the wheel rotations before each trial.
+The mobile platform counts the wheel rotations at the next waypoint.
+The mobile platform counts the wheel rotations after the wheels stop.
+The mobile platform checks the battery voltage during calibration.
+The mobile platform checks the battery voltage before each trial.
+The mobile platform checks the battery voltage at the next waypoint.
+The mobile platform checks the battery voltage after the wheels stop.

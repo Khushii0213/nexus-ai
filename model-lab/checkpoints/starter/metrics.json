@@ -1,0 +1,111 @@
+{
+  "status": "completed",
+  "config": {
+    "context": 48,
+    "width": 48,
+    "heads": 4,
+    "layers": 2,
+    "batch": 16,
+    "steps": 360,
+    "seed": 42,
+    "lr": 0.002
+  },
+  "device": "cpu",
+  "torch_version": "2.11.0",
+  "corpus_sha256": "3c71ca47617fd3b7eadd3b32ae35c019eef53b1756eca2f5f2af703f4a2338b3",
+  "records": [
+    308,
+    38,
+    38
+  ],
+  "vocabulary": 68,
+  "parameters": 65540,
+  "step": 360,
+  "tokens": 276480,
+  "duration_s": 3.3116070830001263,
+  "history": [
+    {
+      "step": 1,
+      "train": 4.2269415855407715,
+      "validation": 3.9418804251735557
+    },
+    {
+      "step": 25,
+      "train": 1.8310683965682983,
+      "validation": 1.7858080479308067
+    },
+    {
+      "step": 50,
+      "train": 1.5753145217895508,
+      "validation": 1.5686226721457117
+    },
+    {
+      "step": 75,
+      "train": 1.509804606437683,
+      "validation": 1.5143783852629717
+    },
+    {
+      "step": 100,
+      "train": 1.3925458192825317,
+      "validation": 1.4139526406262504
+    },
+    {
+      "step": 125,
+      "train": 1.2855064868927002,
+      "validation": 1.282154290837912
+    },
+    {
+      "step": 150,
+      "train": 1.1686241626739502,
+      "validation": 1.1222490085987673
+    },
+    {
+      "step": 175,
+      "train": 1.0103704929351807,
+      "validation": 1.0315043831604238
+    },
+    {
+      "step": 200,
+      "train": 0.9437907338142395,
+      "validation": 0.9390047954994035
+    },
+    {
+      "step": 225,
+      "train": 0.8241716027259827,
+      "validation": 0.8742651579169397
+    },
+    {
+      "step": 250,
+      "train": 0.7907138466835022,
+      "validation": 0.8255395217680596
+    },
+    {
+      "step": 275,
+      "train": 0.7692928910255432,
+      "validation": 0.8005181177019615
+    },
+    {
+      "step": 300,
+      "train": 0.8018986582756042,
+      "validation": 0.793432992795976
+    },
+    {
+      "step": 325,
+      "train": 0.7763540744781494,
+      "validation": 0.7829747413703635
+    },
+    {
+      "step": 350,
+      "train": 0.7745203375816345,
+      "validation": 0.7814054672299824
+    },
+    {
+      "step": 360,
+      "train": 0.7538378834724426,
+      "validation": 0.7813346975133605
+    }
+  ],
+  "test_loss": 0.785854777153605,
+  "perplexity": 2.1942817612602843,
+  "sample": "a stable reference reading before each trial."
+}

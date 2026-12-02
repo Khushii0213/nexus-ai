@@ -1,0 +1,16 @@
+# Python 3.12, CPU reference environment
+fastapi==0.141.1
+pydantic==2.13.5
+uvicorn==0.54.0
+SQLAlchemy==2.1.1
+psycopg[binary]==3.3.5
+httpx==0.28.1
+python-multipart==0.0.32
+torch==2.11.0
+Pillow==10.4.0
+python-docx==1.2.0
+openpyxl==3.1.5
+pypdf==6.16.1
+PyMuPDF==1.28.2
+cryptography==50.0.1
+pytest==9.1.1
