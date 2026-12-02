@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: nexus-ai
+    runtime: python
+    plan: free
+    buildCommand: >-
+      python -m pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu torch==2.11.0 &&
+      python -m pip install --no-cache-dir -r backend/requirements.txt
+    startCommand: >-
+      TRUSTED_ORIGINS="$RENDER_EXTERNAL_URL" python -m uvicorn backend.app.main:app
+      --host 0.0.0.0 --port "$PORT" --workers 1 --no-access-log
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.12
+      - key: COOKIE_SECURE
+        value: "1"
+      - key: ALLOW_GUEST
+        value: "1"
