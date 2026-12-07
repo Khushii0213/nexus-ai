@@ -1,5 +1,7 @@
 # NEXUS AI
 
+[**Live demo on Vercel (Model Lab)**](https://nexus-ai-theta-mauve.vercel.app/) · Try the trained Nexus Mini model and view its training results.
+
 A local-first assistant workspace with streaming chat, a document library, project-scoped conversations and a lab for training small causal Transformers. The download includes the built React application, an original robotics corpus, a trained PyTorch checkpoint and the measurements from that training run.
 
 ## Start on your Mac
